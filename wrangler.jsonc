@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cloudflare-imgbed",
+  "compatibility_date": "2024-08-21",
+  "main": "deploy/worker/index.js",
+  "assets": {
+    "directory": "frontend-dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "compatibility_flags": ["nodejs_compat"]
+}
