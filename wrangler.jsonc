@@ -8,5 +8,17 @@
     "binding": "ASSETS",
     "not_found_handling": "single-page-application"
   },
-  "compatibility_flags": ["nodejs_compat"]
+  "compatibility_flags": ["nodejs_compat"],
+  "r2_buckets": [
+    {
+      "binding": "img_r2",
+      "bucket_name": "xnwh"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "img_url",
+      "id": "8c0f8da58aea46f48a6271bcd491b7d9"
+    }
+  ]
 }
